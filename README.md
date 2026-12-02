@@ -167,8 +167,7 @@ BibTeX:
 
 ## License
 
-Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)  
-See [LICENSE](LICENSE)
+MIT License — Copyright (c) 2026 Craig Ellenwood / Haawke Neural Technology
 
 U.S. Copyright Registration: 1-15179233921 (June 5, 2026)
 
